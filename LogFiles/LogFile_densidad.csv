@@ -1,0 +1,5 @@
+Empleado,Maquina,Pic_vasio,Pic_lleno,Operacion,Resultado,Fecha
+211,Economix 2,12,12,Div/0,FAIL,04/12/2025 14:48:19
+12,Economix 1,1212,12123,109.1100,FAIL,04/12/2025 14:48:15
+202,Economix 1,1212,133,-10.7900,FAIL,04/12/2025 14:48:07
+0,Economix 1,195,355,1.6000,PASS,04/12/2025 15:49:48
